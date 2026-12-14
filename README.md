@@ -43,3 +43,8 @@ jupyter notebook
 Open the `notebooks/` folder and run the six notebooks in order, `01` to `06`. They pass data to each other through files they create
 (`data/processed/`, `models/`, `results/`), which are not stored in Git and are recreated when the notebooks run. The charts are saved to `figures/`, and the PNGs are included here.
 All random operations use `RANDOM_STATE = 42`. The hyperparameter search in notebook 04 takes a few minutes on a laptop.
+
+## Results
+
+Final model: tuned Random Forest (Setting B). On the held-out test set (1,409 customers, 374 churners) it reaches accuracy 0.755, precision 0.526, recall 0.789, F1 0.631 and ROC-AUC 0.846. Its 5-fold cross-validated F1 is 0.639.
+The full comparison of the three models in both settings is in notebook 05.
